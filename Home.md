@@ -1,4 +1,6 @@
 # Welcome to the DogeTracker_Android wiki!
+### Disclaimer
+I want to keep this documentation as understandable as possible. If you find I messed up something, feel free to show me my fault. 
 
 ### Short explaination of current set of files/activities:
 
@@ -8,22 +10,22 @@
 
 **doge_rates.java** - this class gets current Dogecoin rates using coinmarketcap API, saves it to Sharedpreferences file. If somethings wrong and data couldn't be fetched, it returns recent rates.
 
-**help_doge.java** - help view, coming soon
+**help_doge.java** - activity of inapp help view, coming soon
 
-**settings_activity.java** - 
+**settings_activity.java** - activity using PreferenceFragement to save our settings
 
-**wallet_add.java**	
+**wallet_add.java** - activity adding new wallet to json object, we can write, paste or scan dogecoin address. Before adding, we check if address is correct (using **wallet_verify.java**) and fetch first time balance.
 
-**wallet_balance.java**	
+**wallet_balance.java**	- class fetching wallet balance using dogechain.info API
 
-**wallet_list.java**	
+**wallet_list.java** - activity printing wallets list in ListView, showing total balance on toolbar 
 
-**wallet_list_create.java**	
+**wallet_list_create.java** - auxiliary class for wallet_list.java activity, we store here ListView related functions
 
-**wallet_memory.java**	
+**wallet_memory.java** - class responsible for adding, removing and reading wallet for stored json in string. 
 
-wallet_qr_read.java	
+**wallet_qr_read.java** - auxiliary activity for wallet_add.java, we bring here qr code scanner, coming back to wallet_add if we scan 
 
-wallet_verify.java	
+**wallet_verify.java** - auxiliary class for wallet_add, checking checksum of DogeCoin address. Based of example find on: https://rosettacode.org/wiki/Bitcoin/address_validation
 
-wallet_view.java	
+**wallet_view.java** - last but not least, activity showing single wallet, his balance (in doges and current selected FIAT currency) and qr code. Based on dogechain.info API.
