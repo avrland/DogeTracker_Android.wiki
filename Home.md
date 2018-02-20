@@ -1,6 +1,6 @@
 # Welcome to the DogeTracker_Android wiki!
 ### Disclaimer
-I want to keep this documentation as understandable as possible. If you find I messed up something, feel free to show me my fault. 
+I want to keep this documentation as understandable as possible. If you find I messed up something, **please** show me my fault. 
 
 ### Short explaination of current set of files/activities:
 
@@ -22,7 +22,7 @@ I want to keep this documentation as understandable as possible. If you find I m
 
 **wallet_list_create.java** - auxiliary class for wallet_list.java activity, we store here ListView related functions
 
-**wallet_memory.java** - class responsible for adding, removing and reading wallet for stored json in string. 
+**wallet_memory.java** - class responsible for adding, removing and reading wallet for stored json in string. Head to https://github.com/avrland/DogeTracker_Android/wiki/Storing-wallets for more info.
 
 **wallet_qr_read.java** - auxiliary activity for wallet_add.java, we bring here qr code scanner, coming back to wallet_add if we scan 
 
