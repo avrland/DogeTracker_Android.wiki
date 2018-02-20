@@ -1,7 +1,7 @@
 ### Storing wallet address
 **DogeTracker doesn't store any private address, don't try to add any, it won't be accepted.**
 
-We save wallet adresses as json transformed to straight string in SharedPreferences, they look like this:
+Wallet_memory.java is responsible for saving, reading and removing wallet address from our json "database". We save wallet adresses as json transformed to straight string in SharedPreferences, they look like this:
 ```json
 [
   {
@@ -16,4 +16,11 @@ We save wallet adresses as json transformed to straight string in SharedPreferen
   }
 ]
 ```
-During loading from "offline", app converts string to json, and it's working on json with next operations. 
+During loading from "offline", app converts string to json, and it's working on json with next operations. If user just installed app and have no any wallets added, we create empty json object:
+```java
+public String readAllWallets() {
+    SharedPreferences settings = currentContext.getSharedPreferences(PREFS_FILE, PREFS_MODE);
+    walletJsonString = settings.getString(KEY_STRING, "[]");
+    return walletJsonString;
+}
+```
