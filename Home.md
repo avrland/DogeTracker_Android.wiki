@@ -2,6 +2,12 @@
 ### Disclaimer
 I want to keep this documentation as understandable as possible. If you find I messed up something, **please** show me my fault. 
 
+### Installation
+* use Android Studio 3.0.1 of newer 
+* Check out project from Version Control -> Github
+* paste git repo url: https://github.com/avrland/DogeTracker_Android.git
+* hit Clone and magic should be performed 
+
 ### Short explaination of current set of files/activities:
 
 **DrawerActivity.java** - drawer and reactions on buttons, it's implemented by MainActivity.java, help_doge.java, wallet_list.java
